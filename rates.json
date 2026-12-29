@@ -1,0 +1,34 @@
+{
+"checked":"2026-12-29",
+"changed":"",
+"usd":276.4,
+"cny":41.19,
+"meezan":{"bank_date": "2026-12-23", "usd_tt_buy": 275.9, "usd_tt_sell": 276.4, "cny_tt_buy": 41.14, "cny_tt_sell": 41.19, "usd_cash_buy": 273.14, "usd_cash_sell": 279.16, "exchange_date": "2026-12-29", "usd_ex_buy": 278.0, "usd_ex_sell": 278.9, "cny_ex_buy": 42.5, "cny_ex_sell": 46.0},
+"charges_until":"2026-12-31",
+"vat":3,
+"it_filer":6,
+"it_nonfiler":12,
+"cess":0.8,
+"banks":[
+{"id": "meezan", "name": "Meezan Bank", "usd_buy": 275.9, "usd_sell": 276.4, "kind": "Bank transfer", "date": "2026-12-23", "pct": 0.18, "min": 1875, "flat": 0, "swift": 0, "charge_note": "", "charge_ok": true},
+{"id": "hbl", "name": "HBL", "usd_buy": 277.7, "usd_sell": 279.0, "kind": "Exchange company", "date": "", "pct": 0.15, "min": 1500, "flat": 1500, "swift": 0, "charge_note": "", "charge_ok": true, "date_text": "no date shown"},
+{"id": "ubl", "name": "UBL", "usd_buy": 275.3, "usd_sell": 279.0, "kind": "Exchange company", "date": "", "pct": 0.15, "min": 1500, "flat": 1500, "swift": 0, "charge_note": "", "charge_ok": true, "date_text": "old, site says 10/12/2026"},
+{"id": "abl", "name": "Allied Bank", "usd_buy": 277.2, "usd_sell": 279.0, "kind": "Exchange company", "date": "2026-12-22", "pct": 0.15, "min": 1700, "flat": 0, "swift": 0, "charge_note": "2025 rate, confirm with bank", "charge_ok": false}
+],
+"items":[
+{"group": "Toys", "name": "Toys (general)", "code": "9503.0090", "cd": 20, "acd": 2, "rd": 16, "st": 18, "note": ""},
+{"group": "Toys", "name": "Ride-on toys, kids cycles", "code": "9503.0010", "cd": 20, "acd": 2, "rd": 9.6, "st": 18, "note": ""},
+{"group": "Toys", "name": "Party and magic items", "code": "9505.9000", "cd": 20, "acd": 2, "rd": 16, "st": 18, "note": ""},
+{"group": "Stationery", "name": "Ball pens", "code": "9608.1000", "cd": 20, "acd": 2, "rd": 0, "st": 18, "note": "10% sales tax is also listed for this item. Ask your agent if it applies to you."},
+{"group": "Stationery", "name": "Markers", "code": "9608.2000", "cd": 20, "acd": 2, "rd": 0, "st": 18, "note": "10% sales tax is also listed for this item. Ask your agent if it applies to you."},
+{"group": "Stationery", "name": "Pencils and crayons", "code": "9609.1000", "cd": 20, "acd": 2, "rd": 16, "st": 18, "note": "10% sales tax is also listed, and the notification seems to show 20% regulatory duty. Confirm with your agent."},
+{"group": "Stationery", "name": "Erasers", "code": "4016.9290", "cd": 20, "acd": 2, "rd": 8, "st": 18, "note": "10% sales tax is also listed for this item. Ask your agent if it applies to you."},
+{"group": "Stationery", "name": "Notebooks", "code": "4820.1010", "cd": 20, "acd": 2, "rd": 0, "st": 18, "note": ""},
+{"group": "Stationery", "name": "Geometry items", "code": "9017.2000", "cd": 10, "acd": 0, "rd": 4, "st": 18, "note": ""},
+{"group": "Stationery", "name": "Sharpeners", "code": "8214.1000", "cd": 20, "acd": 2, "rd": 9.6, "st": 18, "note": "Confirm the regulatory duty with your agent."},
+{"group": "Stationery", "name": "Plastic school and office items", "code": "3926.1000", "cd": 20, "acd": 2, "rd": 0, "st": 18, "note": ""},
+{"group": "Gifts", "name": "Artificial jewellery", "code": "7117.9000", "cd": 10, "acd": 0, "rd": 20, "st": 25, "note": "Sources differ on regulatory duty (4% or 20%). Confirm with your agent."},
+{"group": "Gifts", "name": "Ceramic showpieces", "code": "6913.9000", "cd": 20, "acd": 2, "rd": 16, "st": 25, "note": ""},
+{"group": "Gifts", "name": "Glassware", "code": "7013.9900", "cd": 20, "acd": 2, "rd": 20, "st": 25, "note": "A 5% China concession is listed. Ask your agent."},
+{"group": "Gifts", "name": "Thermos and flasks", "code": "9617.0010", "cd": 20, "acd": 2, "rd": 20, "st": 18, "note": ""}
+]}
